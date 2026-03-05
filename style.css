@@ -1,0 +1,42 @@
+/* Custom Transitions & Smoothness */
+.transition-colors {
+    transition-property: background-color, border-color, color, fill, stroke;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 300ms;
+}
+
+/* Hover effect untuk kartu skill dan project */
+.skill-card:hover, .group:hover {
+    transform: translateY(-5px);
+    transition: transform 0.3s ease;
+}
+
+/* Memastikan section tidak tertutup Navbar saat klik menu */
+section {
+    scroll-margin-top: 80px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+/* Warna scrollbar mengikuti tema biru Tailwind */
+::-webkit-scrollbar-thumb {
+    background: #3b82f6;
+    border-radius: 10px;
+}
+
+/* Scrollbar hover effect */
+::-webkit-scrollbar-thumb:hover {
+    background: #2563eb;
+}
+
+/* Efek khusus untuk Dark Mode scrollbar */
+.dark ::-webkit-scrollbar-track {
+    background: #0f172a;
+}
